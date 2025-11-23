@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme */
+:root {
+  --background: #ffffff;
+}
+
+/* Dark theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+--background: #3a3a3a;
+
+  }
+}
+
+/* Background only – DO NOT override text color */
+body {
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
